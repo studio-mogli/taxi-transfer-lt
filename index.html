@@ -1,0 +1,1812 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taxi Transfer Las Terrenas y AirPort | Private Transfers by Osiris De León</title>
+  <meta name="description" content="5.0-star private airport transfers to Las Terrenas from El Catey (AZS), Santo Domingo (SDQ), and Punta Cana (PUJ). Led by Osiris De León. Book directly via WhatsApp 24/7." />
+
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Plus Jakarta Sans (Clean Mobile UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Boutique Caribbean Concierge Design Tokens -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0A1D2B',
+            navyLight: '#132F43',
+            sand: '#FAF8F5',
+            studio: '#F3F1EC',
+            sandBorder: '#E8E4DC',
+            gold: '#C6A46C',
+            goldDark: '#A38148',
+            whatsapp: '#1FA855',
+            whatsappHover: '#199148',
+            reviewGold: '#F5B301',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            luxury: '0 22px 55px -16px rgba(10, 29, 43, 0.16)',
+            card: '0 8px 30px -10px rgba(10, 29, 43, 0.07)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Hide horizontal scrollbar on mobile review swipe carousel */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Smooth scroll-reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Consistent date picker icon styling across mobile browsers */
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      opacity: 0.65;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body class="bg-sand text-navy font-sans antialiased selection:bg-gold/30 selection:text-navy overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY TOP HEADER                                                  -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-navy/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2.5">
+      <!-- Clean Typographic Wordmark -->
+      <a href="#top" class="flex flex-col leading-none group focus:outline-none min-w-0">
+        <span class="text-white font-sans font-bold text-[11px] sm:text-xs tracking-[0.22em] uppercase truncate">
+          TAXI TRANSFER
+        </span>
+        <span class="text-gold font-serif italic text-[15px] sm:text-lg tracking-wide mt-0.5 group-hover:text-white transition-colors truncate">
+          Las Terrenas y AirPort
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/80" aria-label="Main navigation">
+        <a href="#routes" class="hover:text-gold transition-colors" data-i18n="nav_routes">Airport Routes</a>
+        <a href="#fleet" class="hover:text-gold transition-colors" data-i18n="nav_fleet">Our Fleet</a>
+        <a href="#local" class="hover:text-gold transition-colors" data-i18n="nav_local">Local Rides</a>
+        <a href="#reviews" class="hover:text-gold transition-colors" data-i18n="nav_reviews">Reviews (5.0★)</a>
+      </nav>
+
+      <!-- Right Controls: EN | ES Switcher + Compact Emerald WhatsApp Pill -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <!-- Bilingual Pill Toggle -->
+        <div class="inline-flex items-center rounded-full bg-white/10 p-0.5 border border-white/15" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            id="btn-lang-en"
+            onclick="setLanguage('en', true)"
+            aria-pressed="true"
+            class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all bg-gold text-navy"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            id="btn-lang-es"
+            onclick="setLanguage('es', true)"
+            aria-pressed="false"
+            class="px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all text-white/80 hover:text-white"
+          >
+            ES
+          </button>
+        </div>
+
+        <!-- Compact Emerald WhatsApp Pill -->
+        <a
+          href="https://wa.me/18293995782"
+          data-wa-type="general"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat on WhatsApp"
+          class="inline-flex items-center gap-1.5 bg-whatsapp hover:bg-whatsappHover active:scale-[0.98] text-white font-semibold text-xs sm:text-sm px-3 sm:px-4 py-2 sm:py-2.5 rounded-full shadow-md transition-all"
+        >
+          <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+          </svg>
+          <span class="hidden sm:inline" data-i18n="nav_whatsapp">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. WANDERLUST HERO + FLOATING QUICK-QUOTE WIDGET                      -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative overflow-hidden bg-gradient-to-br from-navy via-[#113347] to-navy">
+    <!-- Atmospheric Las Terrenas Palm Coast Backdrop with Safe Fallback -->
+    <img
+      src="https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?auto=format&fit=crop&w=1920&q=80"
+      alt="Las Terrenas palm-lined Caribbean coast in Samaná, Dominican Republic"
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover object-center opacity-40 scale-105"
+    />
+    <!-- Deep Atlantic Navy Overlay -->
+    <div class="absolute inset-0 bg-gradient-to-b from-navy/85 via-navy/75 to-navy/95"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-9 pb-14 sm:pt-16 sm:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-7 text-left">
+          <!-- Clickable Google Trust Pill -->
+          <a
+            href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 backdrop-blur-md border border-gold/40 rounded-full px-4 py-2 mb-6 transition-all group"
+          >
+            <span class="text-reviewGold text-sm tracking-tight" aria-hidden="true">★★★★★</span>
+            <span class="text-white text-xs sm:text-sm font-semibold tracking-wide" data-i18n="hero_trust_pill">
+              5.0 / 5.0 · 111+ Verified Google Reviews ↗
+            </span>
+          </a>
+
+          <!-- Editorial Headline -->
+          <h1 class="font-serif text-white text-3xl sm:text-5xl lg:text-[3.3rem] font-semibold leading-[1.12] tracking-tight mb-5" data-i18n="hero_headline">
+            Private Airport Transfers to Las Terrenas. <span class="italic text-gold font-normal">Effortless. Punctual. Direct.</span>
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-white/85 text-base sm:text-lg leading-relaxed max-w-xl mb-7" data-i18n="hero_subheadline">
+            No Uber in Samaná? Travel with Las Terrenas' highest-rated private fleet. <strong class="text-white font-semibold">Led by Osiris De León · 24/7 Pre-Scheduled Pickups</strong> from AZS, SDQ &amp; PUJ.
+          </p>
+
+          <!-- Key Concierge Perks -->
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs sm:text-sm text-white/80">
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+              <span data-i18n="hero_perk_1">Private Direct Vehicles</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+              <span data-i18n="hero_perk_2">Flight Delay Tracking</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+              <span data-i18n="hero_perk_3">English &amp; Spanish Dispatch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Floating Quick-Quote Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-2xl p-5 sm:p-7 shadow-luxury border border-sandBorder">
+            <div class="flex items-center justify-between gap-2 pb-4 mb-5 border-b border-sandBorder">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-goldDark" data-i18n="quote_eyebrow">
+                  Instant Concierge Quote
+                </p>
+                <h2 class="font-serif text-xl sm:text-2xl font-semibold text-navy mt-0.5" data-i18n="quote_title">
+                  Plan Your Transfer
+                </h2>
+              </div>
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-whatsapp bg-whatsapp/10 px-2.5 py-1 rounded-full shrink-0">
+                <span class="w-2 h-2 rounded-full bg-whatsapp animate-pulse"></span>
+                <span data-i18n="quote_online">24/7 Direct</span>
+              </span>
+            </div>
+
+            <form id="quick-quote-form" class="space-y-4">
+              <!-- Route Dropdown -->
+              <div>
+                <label for="quote-route" class="block text-xs font-semibold uppercase tracking-wider text-navy/70 mb-1.5" data-i18n="quote_route_label">
+                  Select Route
+                </label>
+                <select
+                  id="quote-route"
+                  class="w-full rounded-xl border border-sandBorder bg-sand px-3.5 py-3 text-sm font-medium text-navy focus:border-gold focus:ring-2 focus:ring-gold/25 focus:outline-none transition-all"
+                >
+                  <option value="azs" data-i18n="opt_route_azs">Samaná El Catey (AZS) ↔ Las Terrenas</option>
+                  <option value="sdq" data-i18n="opt_route_sdq">Santo Domingo (SDQ) ↔ Las Terrenas</option>
+                  <option value="puj" data-i18n="opt_route_puj">Punta Cana (PUJ) ↔ Las Terrenas</option>
+                  <option value="local" data-i18n="opt_route_local">Local Las Terrenas / Beaches</option>
+                </select>
+              </div>
+
+              <!-- Passengers & Travel Date -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div>
+                  <label for="quote-pax" class="block text-xs font-semibold uppercase tracking-wider text-navy/70 mb-1.5" data-i18n="quote_pax_label">
+                    Passengers
+                  </label>
+                  <select
+                    id="quote-pax"
+                    class="w-full rounded-xl border border-sandBorder bg-sand px-3.5 py-3 text-sm font-medium text-navy focus:border-gold focus:ring-2 focus:ring-gold/25 focus:outline-none transition-all"
+                  >
+                    <option value="1-4" data-i18n="opt_pax_1">1–4 Passengers</option>
+                    <option value="5-8" data-i18n="opt_pax_2">5–8 Passengers</option>
+                    <option value="9-20" data-i18n="opt_pax_3">9–20 Passengers</option>
+                    <option value="20+" data-i18n="opt_pax_4">20+ Group / Coach</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="quote-date" class="block text-xs font-semibold uppercase tracking-wider text-navy/70 mb-1.5" data-i18n="quote_date_label">
+                    Date (Optional)
+                  </label>
+                  <input
+                    type="date"
+                    id="quote-date"
+                    class="w-full rounded-xl border border-sandBorder bg-sand px-3.5 py-3 text-sm font-medium text-navy focus:border-gold focus:ring-2 focus:ring-gold/25 focus:outline-none transition-all"
+                  />
+                </div>
+              </div>
+
+              <!-- Primary Emerald WhatsApp Submit Button -->
+              <button
+                type="submit"
+                class="w-full mt-2 inline-flex items-center justify-center gap-2.5 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm sm:text-base px-5 py-3.5 rounded-xl shadow-lg shadow-whatsapp/25 transition-all"
+              >
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+                </svg>
+                <span data-i18n="quote_cta">Get Instant Quote on WhatsApp</span>
+              </button>
+
+              <p class="text-[11px] text-center text-navy/60 leading-snug pt-0.5" data-i18n="quote_note">
+                Messages include auto-Spanish translation so Osiris De León can reply immediately.
+              </p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. AUTHORITY & TRUST STRIP                                            -->
+  <!-- ===================================================================== -->
+  <section class="relative z-20 -mt-5 sm:-mt-8 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
+      <!-- Trust 1 -->
+      <div class="bg-white rounded-2xl p-5 border border-sandBorder shadow-card flex items-start gap-3.5 reveal">
+        <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-sm text-navy" data-i18n="trust_1_title">Led by Osiris De León</h3>
+          <p class="text-xs text-navy/65 mt-1 leading-relaxed" data-i18n="trust_1_desc">Trusted local host &amp; vetted Samaná driver team.</p>
+        </div>
+      </div>
+
+      <!-- Trust 2 -->
+      <a href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6" target="_blank" rel="noopener noreferrer" class="bg-white hover:border-gold rounded-2xl p-5 border border-sandBorder shadow-card flex items-start gap-3.5 transition-colors reveal">
+        <div class="w-10 h-10 rounded-xl bg-reviewGold/15 text-reviewGold flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-sm text-navy" data-i18n="trust_2_title">5.0 ★ (111+ Google Reviews)</h3>
+          <p class="text-xs text-navy/65 mt-1 leading-relaxed" data-i18n="trust_2_desc">Perfect 5-star traveler reputation in Las Terrenas.</p>
+        </div>
+      </a>
+
+      <!-- Trust 3 -->
+      <div class="bg-white rounded-2xl p-5 border border-sandBorder shadow-card flex items-start gap-3.5 reveal">
+        <div class="w-10 h-10 rounded-xl bg-navy text-gold flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-sm text-navy" data-i18n="trust_3_title">Flight Delay Tracking</h3>
+          <p class="text-xs text-navy/65 mt-1 leading-relaxed" data-i18n="trust_3_desc">We monitor your landing so your driver is waiting.</p>
+        </div>
+      </div>
+
+      <!-- Trust 4 -->
+      <div class="bg-white rounded-2xl p-5 border border-sandBorder shadow-card flex items-start gap-3.5 reveal">
+        <div class="w-10 h-10 rounded-xl bg-whatsapp/12 text-whatsapp flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-semibold text-sm text-navy" data-i18n="trust_4_title">24/7 Direct WhatsApp Dispatch</h3>
+          <p class="text-xs text-navy/65 mt-1 leading-relaxed" data-i18n="trust_4_desc">Featured on GoByTaxi &amp; Wanderlog · Zero middlemen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. MAJOR AIRPORT TRANSFER ROUTES                                      -->
+  <!-- ===================================================================== -->
+  <section id="routes" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="max-w-2xl mb-10 sm:mb-12 reveal">
+      <p class="text-xs font-bold uppercase tracking-[0.22em] text-goldDark mb-2" data-i18n="routes_eyebrow">
+        Direct Airport Corridors
+      </p>
+      <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy leading-tight" data-i18n="routes_title">
+        Seamless Arrivals to Las Terrenas
+      </h2>
+      <p class="text-navy/70 text-sm sm:text-base mt-3 leading-relaxed" data-i18n="routes_subtitle">
+        Skip crowded airport lines and shared shuttles. Step out of arrivals straight into a private, air-conditioned vehicle reserved exclusively for your group.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Route 1: AZS -->
+      <article class="bg-white rounded-2xl p-6 sm:p-7 border border-sandBorder shadow-card flex flex-col justify-between hover:border-gold/80 transition-all reveal">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-navy text-gold font-bold text-xs tracking-widest">
+              AZS ↔ LT
+            </span>
+            <span class="text-xs font-semibold text-navy/65 bg-sand px-3 py-1 rounded-full border border-sandBorder" data-i18n="route_azs_time">
+              ~35–45 min
+            </span>
+          </div>
+
+          <h3 class="font-serif text-2xl font-semibold text-navy leading-snug" data-i18n="route_azs_title">
+            Samaná El Catey (AZS) ↔ Las Terrenas
+          </h3>
+          <p class="text-sm text-navy/70 mt-2.5 leading-relaxed" data-i18n="route_azs_desc">
+            Closest international airport to paradise. Swift, scenic transfer directly to your beachfront villa, hotel, or Airbnb.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-5 pt-5 border-t border-sandBorder">
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_private">✓ Private Direct Ride</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_ac">✓ Cold A/C</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_meet">✓ Meet &amp; Greet at Arrivals</span>
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/18293995782"
+          data-wa-type="route"
+          data-wa-key="azs"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm px-4 py-3.5 rounded-xl transition-all"
+        >
+          <span data-i18n="route_cta">Check Rate on WhatsApp</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <!-- Route 2: SDQ (Most Requested Highlight) -->
+      <article class="bg-white rounded-2xl p-6 sm:p-7 border-2 border-gold shadow-luxury relative flex flex-col justify-between reveal">
+        <div class="absolute -top-3.5 right-6 bg-navy text-gold text-[10px] font-bold uppercase tracking-[0.18em] px-3 py-1 rounded-full shadow-sm" data-i18n="route_popular_tag">
+          Most Requested
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-navy text-gold font-bold text-xs tracking-widest">
+              SDQ ↔ LT
+            </span>
+            <span class="text-xs font-semibold text-navy/65 bg-sand px-3 py-1 rounded-full border border-sandBorder" data-i18n="route_sdq_time">
+              ~2 – 2.5 hrs
+            </span>
+          </div>
+
+          <h3 class="font-serif text-2xl font-semibold text-navy leading-snug" data-i18n="route_sdq_title">
+            Santo Domingo Las Américas (SDQ) ↔ Las Terrenas
+          </h3>
+          <p class="text-sm text-navy/70 mt-2.5 leading-relaxed" data-i18n="route_sdq_desc">
+            Direct via Scenic Atlantic Blvd. Safe, unhurried highway comfort with optional supermarket or coffee stops on request.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-5 pt-5 border-t border-sandBorder">
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_private">✓ Private Direct Ride</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_ac">✓ Cold A/C</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_meet">✓ Meet &amp; Greet at Arrivals</span>
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/18293995782"
+          data-wa-type="route"
+          data-wa-key="sdq"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm px-4 py-3.5 rounded-xl shadow-md shadow-whatsapp/20 transition-all"
+        >
+          <span data-i18n="route_cta">Check Rate on WhatsApp</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </article>
+
+      <!-- Route 3: PUJ -->
+      <article class="bg-white rounded-2xl p-6 sm:p-7 border border-sandBorder shadow-card flex flex-col justify-between hover:border-gold/80 transition-all reveal">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-navy text-gold font-bold text-xs tracking-widest">
+              PUJ ↔ LT
+            </span>
+            <span class="text-xs font-semibold text-navy/65 bg-sand px-3 py-1 rounded-full border border-sandBorder" data-i18n="route_puj_time">
+              ~3.5 – 4 hrs
+            </span>
+          </div>
+
+          <h3 class="font-serif text-2xl font-semibold text-navy leading-snug" data-i18n="route_puj_title">
+            Punta Cana International (PUJ) ↔ Las Terrenas
+          </h3>
+          <p class="text-sm text-navy/70 mt-2.5 leading-relaxed" data-i18n="route_puj_desc">
+            Private door-to-door comfort across the island. Spacious seating and seasoned highway drivers for effortless long-haul travel.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-5 pt-5 border-t border-sandBorder">
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_private">✓ Private Direct Ride</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_ac">✓ Cold A/C</span>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-navy/80 bg-sand px-2.5 py-1.5 rounded-lg" data-i18n="badge_meet">✓ Meet &amp; Greet at Arrivals</span>
+          </div>
+        </div>
+
+        <a
+          href="https://wa.me/18293995782"
+          data-wa-type="route"
+          data-wa-key="puj"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm px-4 py-3.5 rounded-xl transition-all"
+        >
+          <span data-i18n="route_cta">Check Rate on WhatsApp</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. EXECUTIVE FLEET SHOWCASE (STUDIO FRAMING: #F3F1EC + OBJECT-CONTAIN)-->
+  <!-- ===================================================================== -->
+  <section id="fleet" class="py-16 sm:py-24 bg-white border-y border-sandBorder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12 reveal">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-goldDark mb-2" data-i18n="fleet_eyebrow">
+            Modern White Executive Fleet
+          </p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy leading-tight" data-i18n="fleet_title">
+            Clean, Spacious Vehicles for Every Group Size
+          </h2>
+          <p class="text-navy/70 text-sm sm:text-base mt-3 leading-relaxed" data-i18n="fleet_subtitle">
+            From private couple transfers to destination weddings and corporate retreats, every white fleet vehicle is immaculately maintained with strong A/C and ample luggage space.
+          </p>
+        </div>
+        <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-navy/75 bg-sand px-4 py-2 rounded-full border border-sandBorder self-start md:self-auto" data-i18n="fleet_badge">
+          Child Seat Assistance Available
+        </span>
+      </div>
+
+      <!-- 2x2 Desktop Grid, Stacked Mobile Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+
+        <!-- Vehicle 1: Private VIP Minivan (vehicle-1.jpg) -->
+        <article class="bg-sand rounded-2xl overflow-hidden border border-sandBorder shadow-card flex flex-col justify-between group reveal">
+          <div>
+            <!-- Soft Studio Stage (#F3F1EC) + object-contain prevents cropping bumpers/roofs -->
+            <div class="relative aspect-[16/10] bg-studio border-b border-sandBorder overflow-hidden flex items-center justify-center p-4 sm:p-5">
+              <img
+                src="vehicle-1.jpg"
+                alt="Private VIP Minivan — Honda Odyssey"
+                onerror="handleFleetImgError(this)"
+                class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
+              />
+              <!-- Clean Studio SVG Fallback (shown automatically if vehicle-1.jpg is not present) -->
+              <div class="fleet-fallback hidden absolute inset-0 bg-studio flex flex-col items-center justify-center p-6 text-center">
+                <div class="w-full max-w-[230px] text-navy/85 mb-3">
+                  <svg viewBox="0 0 240 90" fill="none" class="w-full h-auto" aria-hidden="true">
+                    <path d="M22 64h196M34 64l6-22c4-11 16-19 32-19h84c18 0 34 7 44 19l10 12c3 3 4 7 4 10H34z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                    <path d="M72 29h56v17H56l16-17zM136 29h24c11 0 21 5 28 17h-52V29z" stroke="#A38148" stroke-width="2"/>
+                    <circle cx="68" cy="66" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="68" cy="66" r="4" fill="#A38148"/>
+                    <circle cx="178" cy="66" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="178" cy="66" r="4" fill="#A38148"/>
+                  </svg>
+                </div>
+                <span class="text-[11px] uppercase tracking-[0.2em] text-goldDark font-bold">Executive White Fleet</span>
+                <span class="text-navy/60 text-xs mt-0.5">Honda Odyssey · 1–5 Pax</span>
+              </div>
+
+              <span class="absolute top-3.5 left-3.5 bg-navy text-gold text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-sm" data-i18n="v1_pax_badge">
+                1–5 Pax
+              </span>
+            </div>
+
+            <div class="p-6">
+              <p class="text-xs font-semibold uppercase tracking-widest text-goldDark">Honda Odyssey</p>
+              <h3 class="font-serif text-2xl font-semibold text-navy mt-1" data-i18n="v1_title">Private VIP Minivan</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed" data-i18n="v1_desc">
+                Ideal for couples, families &amp; luggage. Quiet cabin, smooth highway suspension, and comfortable boarding.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-sandBorder text-xs font-semibold text-navy/80">
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v1_spec_pax">👤 1–5 Pax</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v1_spec_bags">🧳 5 Suitcases</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="spec_ac">❄️ Cold A/C</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a
+              href="https://wa.me/18293995782"
+              data-wa-type="fleet"
+              data-wa-key="v1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm px-4 py-3.5 rounded-xl transition-all"
+            >
+              <span data-i18n="fleet_cta">Reserve This Vehicle</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Vehicle 2: Executive Passenger Van (vehicle-2.jpg) -->
+        <article class="bg-sand rounded-2xl overflow-hidden border border-sandBorder shadow-card flex flex-col justify-between group reveal">
+          <div>
+            <div class="relative aspect-[16/10] bg-studio border-b border-sandBorder overflow-hidden flex items-center justify-center p-4 sm:p-5">
+              <img
+                src="vehicle-2.jpg"
+                alt="Executive Passenger Van — Hyundai H1-style"
+                onerror="handleFleetImgError(this)"
+                class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
+              />
+              <div class="fleet-fallback hidden absolute inset-0 bg-studio flex flex-col items-center justify-center p-6 text-center">
+                <div class="w-full max-w-[235px] text-navy/85 mb-3">
+                  <svg viewBox="0 0 240 90" fill="none" class="w-full h-auto" aria-hidden="true">
+                    <path d="M20 64h200M30 64V32c0-8 7-14 16-14h118c14 0 25 6 33 17l13 18c2 3 3 7 3 11H30z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                    <path d="M44 26h46v18H44V26zM98 26h46v18H98V26zM152 26h18c9 0 17 6 23 18h-41V26z" stroke="#A38148" stroke-width="2"/>
+                    <circle cx="66" cy="66" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="66" cy="66" r="4" fill="#A38148"/>
+                    <circle cx="178" cy="66" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="178" cy="66" r="4" fill="#A38148"/>
+                  </svg>
+                </div>
+                <span class="text-[11px] uppercase tracking-[0.2em] text-goldDark font-bold">Executive White Fleet</span>
+                <span class="text-navy/60 text-xs mt-0.5">Hyundai H1-Style · 5–9 Pax</span>
+              </div>
+
+              <span class="absolute top-3.5 left-3.5 bg-navy text-gold text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-sm" data-i18n="v2_pax_badge">
+                5–9 Pax
+              </span>
+            </div>
+
+            <div class="p-6">
+              <p class="text-xs font-semibold uppercase tracking-widest text-goldDark">Hyundai H1-Style</p>
+              <h3 class="font-serif text-2xl font-semibold text-navy mt-1" data-i18n="v2_title">Executive Passenger Van</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed" data-i18n="v2_desc">
+                Spacious comfort for medium groups, extended families, and travelers with surfboards or extra luggage.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-sandBorder text-xs font-semibold text-navy/80">
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v2_spec_pax">👤 5–9 Pax</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v2_spec_bags">🧳 9 Suitcases</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="spec_ac">❄️ Cold A/C</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a
+              href="https://wa.me/18293995782"
+              data-wa-type="fleet"
+              data-wa-key="v2"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm px-4 py-3.5 rounded-xl transition-all"
+            >
+              <span data-i18n="fleet_cta">Reserve This Vehicle</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Vehicle 3: Group Minibus / Coaster (vehicle-3.jpg) -->
+        <article class="bg-sand rounded-2xl overflow-hidden border border-sandBorder shadow-card flex flex-col justify-between group reveal">
+          <div>
+            <div class="relative aspect-[16/10] bg-studio border-b border-sandBorder overflow-hidden flex items-center justify-center p-4 sm:p-5">
+              <img
+                src="vehicle-3.jpg"
+                alt="Group Minibus / Coaster — Toyota Coaster"
+                onerror="handleFleetImgError(this)"
+                class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
+              />
+              <div class="fleet-fallback hidden absolute inset-0 bg-studio flex flex-col items-center justify-center p-6 text-center">
+                <div class="w-full max-w-[240px] text-navy/85 mb-3">
+                  <svg viewBox="0 0 240 90" fill="none" class="w-full h-auto" aria-hidden="true">
+                    <path d="M18 64h204M26 64V24c0-5 5-9 11-9h154c9 0 16 5 19 14l7 21c1 4 1 9 1 14H26z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                    <path d="M38 24h34v18H38V24zM78 24h34v18H78V24zM118 24h34v18h-34V24zM158 24h32c6 0 11 5 14 18h-46V24z" stroke="#A38148" stroke-width="2"/>
+                    <circle cx="64" cy="66" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="64" cy="66" r="4" fill="#A38148"/>
+                    <circle cx="176" cy="66" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="176" cy="66" r="4" fill="#A38148"/>
+                  </svg>
+                </div>
+                <span class="text-[11px] uppercase tracking-[0.2em] text-goldDark font-bold">Executive White Fleet</span>
+                <span class="text-navy/60 text-xs mt-0.5">Toyota Coaster · 10–22 Pax</span>
+              </div>
+
+              <span class="absolute top-3.5 left-3.5 bg-navy text-gold text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-sm" data-i18n="v3_pax_badge">
+                10–22 Pax
+              </span>
+            </div>
+
+            <div class="p-6">
+              <p class="text-xs font-semibold uppercase tracking-widest text-goldDark">Toyota Coaster</p>
+              <h3 class="font-serif text-2xl font-semibold text-navy mt-1" data-i18n="v3_title">Group Minibus / Coaster</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed" data-i18n="v3_desc">
+                Built for weddings, wellness retreats &amp; large families traveling together comfortably in one dedicated vehicle.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-sandBorder text-xs font-semibold text-navy/80">
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v3_spec_pax">👤 10–22 Pax</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v3_spec_bags">🧳 Large Cargo</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="spec_ac">❄️ Cold A/C</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a
+              href="https://wa.me/18293995782"
+              data-wa-type="fleet"
+              data-wa-key="v3"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm px-4 py-3.5 rounded-xl transition-all"
+            >
+              <span data-i18n="fleet_cta">Reserve This Vehicle</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Vehicle 4: Private Tour Coach (vehicle-4.jpg) -->
+        <article class="bg-sand rounded-2xl overflow-hidden border border-sandBorder shadow-card flex flex-col justify-between group reveal">
+          <div>
+            <div class="relative aspect-[16/10] bg-studio border-b border-sandBorder overflow-hidden flex items-center justify-center p-4 sm:p-5">
+              <img
+                src="vehicle-4.jpg"
+                alt="Private Tour Coach — Full-Size Bus"
+                onerror="handleFleetImgError(this)"
+                class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
+              />
+              <div class="fleet-fallback hidden absolute inset-0 bg-studio flex flex-col items-center justify-center p-6 text-center">
+                <div class="w-full max-w-[245px] text-navy/85 mb-3">
+                  <svg viewBox="0 0 240 90" fill="none" class="w-full h-auto" aria-hidden="true">
+                    <path d="M14 66h212M20 66V20c0-4 4-8 9-8h176c7 0 13 5 15 13l5 25c1 5 1 11 1 16H20z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                    <path d="M30 21h170c4 0 8 4 10 17H30V21z" stroke="#A38148" stroke-width="2"/>
+                    <path d="M68 21v17M106 21v17M144 21v17M182 21v17" stroke="#A38148" stroke-width="1.5" stroke-opacity="0.7"/>
+                    <circle cx="58" cy="68" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="58" cy="68" r="4" fill="#A38148"/>
+                    <circle cx="182" cy="68" r="12" fill="#F3F1EC" stroke="currentColor" stroke-width="2.4"/>
+                    <circle cx="182" cy="68" r="4" fill="#A38148"/>
+                  </svg>
+                </div>
+                <span class="text-[11px] uppercase tracking-[0.2em] text-goldDark font-bold">Executive White Fleet</span>
+                <span class="text-navy/60 text-xs mt-0.5">Full-Size Coach · 25–50+ Pax</span>
+              </div>
+
+              <span class="absolute top-3.5 left-3.5 bg-navy text-gold text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-sm" data-i18n="v4_pax_badge">
+                25–50+ Pax
+              </span>
+            </div>
+
+            <div class="p-6">
+              <p class="text-xs font-semibold uppercase tracking-widest text-goldDark" data-i18n="v4_model">Full-Size Bus</p>
+              <h3 class="font-serif text-2xl font-semibold text-navy mt-1" data-i18n="v4_title">Private Tour Coach</h3>
+              <p class="text-sm text-navy/70 mt-2 leading-relaxed" data-i18n="v4_desc">
+                Executive charter for large excursions, corporate groups &amp; wedding shuttles with full undercarriage luggage bays.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mt-5 pt-4 border-t border-sandBorder text-xs font-semibold text-navy/80">
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v4_spec_pax">👤 25–50+ Pax</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="v4_spec_bags">🧳 Under-Bay</span>
+                <span class="bg-white border border-sandBorder px-2.5 py-1 rounded-lg" data-i18n="spec_ac">❄️ Cold A/C</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6">
+            <a
+              href="https://wa.me/18293995782"
+              data-wa-type="fleet"
+              data-wa-key="v4"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.99] text-white font-semibold text-sm px-4 py-3.5 rounded-xl transition-all"
+            >
+              <span data-i18n="fleet_cta">Reserve This Vehicle</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. LOCAL SERVICES & 3-STEP BOOKING FLOW                               -->
+  <!-- ===================================================================== -->
+  <section id="local" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+      <!-- Left: Local Destinations & Package Delivery -->
+      <div class="lg:col-span-6 reveal">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-goldDark mb-2" data-i18n="local_eyebrow">
+          Beyond The Airport
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy leading-tight" data-i18n="local_title">
+          Local &amp; Samaná Peninsula Rides
+        </h2>
+        <p class="text-navy/70 text-sm sm:text-base mt-3 leading-relaxed" data-i18n="local_subtitle">
+          Need a trusted driver for beach clubs, sunset dinners, or El Limón excursions? Tap any destination below to message Osiris directly.
+        </p>
+
+        <!-- Interactive Local Destination Pills -->
+        <div class="flex flex-wrap gap-2.5 mt-6">
+          <a href="https://wa.me/18293995782" data-wa-type="local" data-wa-dest="Las Terrenas" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:border-gold px-4 py-2.5 rounded-full border border-sandBorder text-sm font-semibold text-navy/85 shadow-sm transition-all">
+            <span class="w-2 h-2 rounded-full bg-gold"></span> Las Terrenas
+          </a>
+          <a href="https://wa.me/18293995782" data-wa-type="local" data-wa-dest="Playa Cosón" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:border-gold px-4 py-2.5 rounded-full border border-sandBorder text-sm font-semibold text-navy/85 shadow-sm transition-all">
+            <span class="w-2 h-2 rounded-full bg-gold"></span> Playa Cosón
+          </a>
+          <a href="https://wa.me/18293995782" data-wa-type="local" data-wa-dest="Playa Bonita" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:border-gold px-4 py-2.5 rounded-full border border-sandBorder text-sm font-semibold text-navy/85 shadow-sm transition-all">
+            <span class="w-2 h-2 rounded-full bg-gold"></span> Playa Bonita
+          </a>
+          <a href="https://wa.me/18293995782" data-wa-type="local" data-wa-dest="El Portillo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:border-gold px-4 py-2.5 rounded-full border border-sandBorder text-sm font-semibold text-navy/85 shadow-sm transition-all">
+            <span class="w-2 h-2 rounded-full bg-gold"></span> El Portillo
+          </a>
+          <a href="https://wa.me/18293995782" data-wa-type="local" data-wa-dest="El Limón" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:border-gold px-4 py-2.5 rounded-full border border-sandBorder text-sm font-semibold text-navy/85 shadow-sm transition-all">
+            <span class="w-2 h-2 rounded-full bg-gold"></span> El Limón
+          </a>
+          <a href="https://wa.me/18293995782" data-wa-type="local" data-wa-dest="Samaná" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:border-gold px-4 py-2.5 rounded-full border border-sandBorder text-sm font-semibold text-navy/85 shadow-sm transition-all">
+            <span class="w-2 h-2 rounded-full bg-gold"></span> Samaná
+          </a>
+        </div>
+
+        <!-- Package & Document Delivery Highlight Card -->
+        <div class="mt-7 bg-navy text-white rounded-2xl p-6 shadow-luxury border border-white/10">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold" data-i18n="delivery_eyebrow">
+                Trusted Courier Service
+              </span>
+              <h3 class="font-serif text-xl font-semibold mt-1" data-i18n="delivery_title">
+                Package &amp; Document Delivery
+              </h3>
+              <p class="text-white/75 text-xs sm:text-sm mt-1.5 leading-relaxed" data-i18n="delivery_desc">
+                Fast, secure hand-to-hand delivery across Las Terrenas, Samaná, and Santo Domingo routes.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/18293995782"
+              data-wa-type="delivery"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover text-white font-semibold text-xs sm:text-sm px-4 py-3 rounded-xl transition-all"
+              data-i18n="delivery_cta"
+            >
+              Book via WhatsApp →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: 3-Step Visual Booking Flow -->
+      <div class="lg:col-span-6 reveal">
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-sandBorder shadow-card">
+          <p class="text-xs font-bold uppercase tracking-[0.22em] text-goldDark mb-2" data-i18n="steps_eyebrow">
+            Zero-Friction Booking
+          </p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-navy mb-7" data-i18n="steps_title">
+            How Your Transfer Works
+          </h2>
+
+          <ol class="space-y-6 relative before:content-[''] before:absolute before:left-[19px] before:top-3 before:bottom-3 before:w-px before:bg-sandBorder">
+            <li class="relative pl-14">
+              <span class="absolute left-0 top-0 w-10 h-10 rounded-full bg-navy text-gold font-serif font-bold text-sm flex items-center justify-center shadow-sm">
+                01
+              </span>
+              <h3 class="font-semibold text-base text-navy" data-i18n="step_1_title">
+                Tap WhatsApp &amp; Share Flight
+              </h3>
+              <p class="text-sm text-navy/70 mt-1 leading-relaxed" data-i18n="step_1_desc">
+                Send your airport, arrival time, and group size straight to Osiris De León—no lengthy forms or accounts.
+              </p>
+            </li>
+
+            <li class="relative pl-14">
+              <span class="absolute left-0 top-0 w-10 h-10 rounded-full bg-navy text-gold font-serif font-bold text-sm flex items-center justify-center shadow-sm">
+                02
+              </span>
+              <h3 class="font-semibold text-base text-navy" data-i18n="step_2_title">
+                Instant Rate Confirmation
+              </h3>
+              <p class="text-sm text-navy/70 mt-1 leading-relaxed" data-i18n="step_2_desc">
+                Receive a clear, fair private rate right away on WhatsApp along with your confirmed vehicle assignment.
+              </p>
+            </li>
+
+            <li class="relative pl-14">
+              <span class="absolute left-0 top-0 w-10 h-10 rounded-full bg-whatsapp text-white font-serif font-bold text-sm flex items-center justify-center shadow-sm">
+                03
+              </span>
+              <h3 class="font-semibold text-base text-navy" data-i18n="step_3_title">
+                Meet Osiris or Team at Arrivals
+              </h3>
+              <p class="text-sm text-navy/70 mt-1 leading-relaxed" data-i18n="step_3_desc">
+                We track your flight automatically. Step out of arrivals to a warm welcome, luggage help, and a cold A/C ride to Las Terrenas.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. VERIFIED 5-STAR SOCIAL PROOF (CAROUSEL ON MOBILE, 2x2 ON DESKTOP)  -->
+  <!-- ===================================================================== -->
+  <section id="reviews" class="py-16 sm:py-24 bg-white border-t border-sandBorder">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-10 reveal">
+        <div>
+          <div class="inline-flex items-center gap-2 mb-2.5">
+            <span class="text-reviewGold text-base tracking-tight">★★★★★</span>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-goldDark" data-i18n="reviews_eyebrow">
+              5.0 ★ Rated Across 111+ Google Reviews
+            </span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-navy leading-tight" data-i18n="reviews_title">
+            Trusted by Travelers Year After Year
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold text-navy/75 bg-sand border border-sandBorder px-3.5 py-1.5 rounded-full" data-i18n="badge_gobytaxi">
+            Featured on GoByTaxi
+          </span>
+          <span class="text-xs font-semibold text-navy/75 bg-sand border border-sandBorder px-3.5 py-1.5 rounded-full" data-i18n="badge_wanderlog">
+            Featured on Wanderlog
+          </span>
+        </div>
+      </div>
+
+      <!-- Mobile Swipe Hint -->
+      <p class="md:hidden text-xs font-medium text-navy/55 mb-3 flex items-center gap-1.5" data-i18n="reviews_swipe_hint">
+        <span>Swipe to read verified traveler stories</span>
+        <span aria-hidden="true">→</span>
+      </p>
+
+      <!-- Horizontal Scroll-Snap Carousel on Mobile, 2x2 Grid on Desktop -->
+      <div class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-4 -mx-4 px-4 md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-2 md:gap-6 md:overflow-visible no-scrollbar">
+
+        <!-- Review 1: Rauly Garcia -->
+        <article class="snap-center shrink-0 w-[86vw] sm:w-[70vw] md:w-auto bg-sand rounded-2xl p-6 sm:p-7 border border-sandBorder flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-reviewGold text-sm tracking-tight" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-goldDark bg-gold/15 border border-gold/30 px-3 py-1 rounded-full" data-i18n="rev1_tag">
+                Family &amp; Car Seat Safe
+              </span>
+            </div>
+            <blockquote class="font-serif text-lg sm:text-xl text-navy leading-relaxed" data-i18n="rev1_text">
+              "Osiris made our 2+ hour drive feel completely safe and knowledgeable from start to finish. He helped install our child's car seat, happily stopped for groceries on the way, and arranged a trusted associate for our follow-up trip."
+            </blockquote>
+          </div>
+          <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between gap-3">
+            <div>
+              <p class="font-semibold text-sm text-navy">Rauly Garcia</p>
+              <p class="text-xs text-navy/55" data-i18n="rev_google_label">Verified Google Review</p>
+            </div>
+            <a href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-goldDark hover:text-navy transition-colors" data-i18n="rev_verify">
+              Verify on Google ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Review 2: Stanislav Doktorovich -->
+        <article class="snap-center shrink-0 w-[86vw] sm:w-[70vw] md:w-auto bg-sand rounded-2xl p-6 sm:p-7 border border-sandBorder flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-reviewGold text-sm tracking-tight" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-goldDark bg-gold/15 border border-gold/30 px-3 py-1 rounded-full" data-i18n="rev2_tag">
+                2+ Year Repeat Client
+              </span>
+            </div>
+            <blockquote class="font-serif text-lg sm:text-xl text-navy leading-relaxed" data-i18n="rev2_text">
+              "We have relied on Osiris for over two years for everything from quick beach rides to 200 km airport transfers. Even during peak times, trusted colleagues step in seamlessly so travel plans never fail."
+            </blockquote>
+          </div>
+          <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between gap-3">
+            <div>
+              <p class="font-semibold text-sm text-navy">Stanislav Doktorovich</p>
+              <p class="text-xs text-navy/55" data-i18n="rev_google_label">Verified Google Review</p>
+            </div>
+            <a href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-goldDark hover:text-navy transition-colors" data-i18n="rev_verify">
+              Verify on Google ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Review 3: Damoy -->
+        <article class="snap-center shrink-0 w-[86vw] sm:w-[70vw] md:w-auto bg-sand rounded-2xl p-6 sm:p-7 border border-sandBorder flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-reviewGold text-sm tracking-tight" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-goldDark bg-gold/15 border border-gold/30 px-3 py-1 rounded-full" data-i18n="rev3_tag">
+                Round-Trip Airport VIP
+              </span>
+            </div>
+            <blockquote class="font-serif text-lg sm:text-xl text-navy leading-relaxed" data-i18n="rev3_text">
+              "Smooth round-trip between Santo Domingo and Las Terrenas—punctual, easy scheduling, and safe driving. He shared local sights along the highway and even offered a neck pillow for the ride."
+            </blockquote>
+          </div>
+          <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between gap-3">
+            <div>
+              <p class="font-semibold text-sm text-navy">Damoy</p>
+              <p class="text-xs text-navy/55" data-i18n="rev_google_label">Verified Google Review</p>
+            </div>
+            <a href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-goldDark hover:text-navy transition-colors" data-i18n="rev_verify">
+              Verify on Google ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Review 4: Ariel Vittini -->
+        <article class="snap-center shrink-0 w-[86vw] sm:w-[70vw] md:w-auto bg-sand rounded-2xl p-6 sm:p-7 border border-sandBorder flex flex-col justify-between reveal">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="text-reviewGold text-sm tracking-tight" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-goldDark bg-gold/15 border border-gold/30 px-3 py-1 rounded-full" data-i18n="rev4_tag">
+                Fair Rates &amp; Hospitality
+              </span>
+            </div>
+            <blockquote class="font-serif text-lg sm:text-xl text-navy leading-relaxed" data-i18n="rev4_text">
+              "Osiris and his team went above and beyond to keep our family safe and welcomed across all our local transport needs—always punctual, friendly, and at very reasonable rates."
+            </blockquote>
+          </div>
+          <div class="mt-6 pt-4 border-t border-sandBorder flex items-center justify-between gap-3">
+            <div>
+              <p class="font-semibold text-sm text-navy">Ariel Vittini</p>
+              <p class="text-xs text-navy/55" data-i18n="rev_google_label">Verified Google Review</p>
+            </div>
+            <a href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-goldDark hover:text-navy transition-colors" data-i18n="rev_verify">
+              Verify on Google ↗
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Prominent Google Reviews Verification CTA -->
+      <div class="mt-10 text-center reveal">
+        <a
+          href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2.5 bg-navy hover:bg-navyLight text-white font-semibold text-sm sm:text-base px-7 py-4 rounded-xl shadow-luxury transition-all"
+        >
+          <span class="text-reviewGold">★★★★★</span>
+          <span data-i18n="reviews_all_cta">Read All 111+ 5-Star Reviews on Google ↗</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. FOOTER + LAZY-LOADED MAP + STUDIO MOGLI CREDIT                     -->
+  <!-- Generous mobile bottom padding (pb-28 / 112px) prevents overlap with  -->
+  <!-- the fixed Sticky Mobile Bottom Bar on mobile/tablet viewports.        -->
+  <!-- ===================================================================== -->
+  <footer class="bg-navy text-white pt-16 pb-28 lg:pb-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+
+        <!-- Business Identity & Contact -->
+        <div class="lg:col-span-5 space-y-5">
+          <div>
+            <p class="text-white font-sans font-bold text-sm tracking-[0.22em] uppercase">
+              TAXI TRANSFER
+            </p>
+            <p class="text-gold font-serif italic text-2xl mt-0.5">
+              Las Terrenas y AirPort
+            </p>
+            <p class="text-xs uppercase tracking-[0.18em] text-white/65 mt-2" data-i18n="footer_host">
+              Host: Osiris De León
+            </p>
+          </div>
+
+          <p class="text-sm text-white/75 leading-relaxed" data-i18n="footer_about">
+            Premier private airport transfers and executive local transportation across Las Terrenas, Samaná, Santo Domingo, and Punta Cana.
+          </p>
+
+          <div class="space-y-3 pt-1 text-sm">
+            <!-- Physical Address -->
+            <div class="flex items-start gap-3">
+              <span class="text-gold mt-0.5 shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                </svg>
+              </span>
+              <span class="text-white/85">
+                Al lado del multiuso de, C. Juan Pablo Duarte, Las Terrenas 32000, Dominican Republic
+              </span>
+            </div>
+
+            <!-- Phone / WhatsApp -->
+            <div class="flex items-center gap-3">
+              <span class="text-whatsapp shrink-0">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2z"/>
+                </svg>
+              </span>
+              <a href="tel:+18293995782" class="text-white font-semibold hover:text-gold transition-colors">
+                +1 (829) 399-5782
+              </a>
+            </div>
+
+            <!-- Hours -->
+            <div class="flex items-center gap-3">
+              <span class="text-gold shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </span>
+              <span class="text-white/85" data-i18n="footer_hours">
+                24/7 Pre-Scheduled Airport Transfers via WhatsApp
+              </span>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a
+              href="https://wa.me/18293995782"
+              data-wa-type="general"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2.5 bg-whatsapp hover:bg-whatsappHover text-white font-semibold text-sm px-5 py-3 rounded-xl transition-all"
+              data-i18n="footer_cta"
+            >
+              Message Osiris on WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Lazy-Loaded Responsive Google Map -->
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl overflow-hidden border border-white/15 bg-navyLight h-72 sm:h-80 shadow-luxury">
+            <iframe
+              title="Taxi Transfer Las Terrenas y AirPort Headquarters Map"
+              src="https://maps.google.com/maps?q=Al%20lado%20del%20multiuso%20de%2C%20C.%20Juan%20Pablo%20Duarte%2C%20Las%20Terrenas%2032000%2C%20Dominican%20Republic&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="flex items-center justify-between mt-3 text-xs text-white/60">
+            <span data-i18n="footer_map_caption">Las Terrenas Base · Samaná Peninsula</span>
+            <a href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6" target="_blank" rel="noopener noreferrer" class="text-gold hover:underline" data-i18n="footer_open_maps">
+              Open Official Google Listing ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Refined Studio Mogli Agency Credit -->
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <p class="text-center sm:text-left">
+          © <span id="year"></span> Taxi Transfer Las Terrenas y AirPort. <span data-i18n="footer_rights">All rights reserved.</span>
+        </p>
+
+        <!-- Studio Mogli Credit Bar -->
+        <a
+          href="https://studiomogli.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 text-white/75 hover:text-gold transition-colors py-1 px-3 rounded-full bg-white/5 border border-white/10"
+        >
+          <span data-i18n="credit_prefix">Made with</span>
+          <svg class="w-3.5 h-3.5 text-rose-500 fill-current shrink-0" viewBox="0 0 24 24" aria-label="love" role="img">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span data-i18n="credit_by">by</span>
+          <span class="font-semibold tracking-wide text-gold">Studio Mogli</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY MOBILE BOTTOM BAR (Hidden on Large Desktop, Fixed on Mobile)   -->
+  <!-- ===================================================================== -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-50 bg-navy/95 backdrop-blur-md border-t border-white/15 px-4 py-3 shadow-2xl">
+    <div class="flex items-center justify-between gap-3 max-w-xl mx-auto">
+      <a href="https://maps.app.goo.gl/TNbefqPUfYUmX69y6" target="_blank" rel="noopener noreferrer" class="flex flex-col shrink-0">
+        <span class="text-white font-bold text-sm flex items-center gap-1">
+          5.0 <span class="text-reviewGold">★</span>
+        </span>
+        <span class="text-[11px] text-white/70 leading-tight" data-i18n="sticky_reviews">(111 Reviews)</span>
+      </a>
+
+      <a
+        href="https://wa.me/18293995782"
+        data-wa-type="general"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex-1 inline-flex items-center justify-center gap-2 bg-whatsapp hover:bg-whatsappHover active:scale-[0.98] text-white font-semibold text-sm px-4 py-3 rounded-xl shadow-lg shadow-whatsapp/25 transition-all"
+      >
+        <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+        </svg>
+        <span data-i18n="sticky_cta">Book on WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- V2 ZERO-BACKEND ENGINE:                                               -->
+  <!-- 1) Instant Auto Language Detection (localStorage -> Browser -> TZ)    -->
+  <!-- 2) Dual-Language EN+ES Pre-Filled WhatsApp Redirect Engine            -->
+  <!-- ===================================================================== -->
+  <script>
+    const WHATSAPP_BASE = 'https://wa.me/18293995782';
+    const STORAGE_KEY = 'lt_lang';
+    let currentLang = 'en';
+
+    // Native Spanish-speaking country timezones used strictly as fallback when navigator language is unavailable
+    const SPANISH_TIMEZONES = new Set([
+      'America/Santo_Domingo',
+      'America/Mexico_City',
+      'America/Bogota',
+      'America/Lima',
+      'America/Argentina/Buenos_Aires',
+      'America/Santiago',
+      'America/Caracas',
+      'America/Guayaquil',
+      'America/Guatemala',
+      'America/Havana',
+      'America/La_Paz',
+      'America/Tegucigalpa',
+      'America/Asuncion',
+      'America/El_Salvador',
+      'America/Managua',
+      'America/Costa_Rica',
+      'America/Panama',
+      'America/Montevideo',
+      'America/Puerto_Rico',
+      'Europe/Madrid',
+      'Atlantic/Canary'
+    ]);
+
+    /**
+     * Safe localStorage helpers (prevent SecurityError inside sandboxed iframes or strict privacy modes)
+     */
+    function getStoredLang() {
+      try {
+        const val = window.localStorage.getItem(STORAGE_KEY);
+        return (val === 'en' || val === 'es') ? val : null;
+      } catch (err) {
+        return null;
+      }
+    }
+
+    function saveStoredLang(lang) {
+      try {
+        window.localStorage.setItem(STORAGE_KEY, lang);
+      } catch (err) {
+        // Ignore storage restrictions gracefully
+      }
+    }
+
+    /**
+     * Zero-Backend 0ms Auto Language Detection
+     * Priority:
+     * 1) Explicit user choice in localStorage ('lt_lang')
+     * 2) Primary browser language (navigator.languages[0] / navigator.language):
+     *    - Starts with 'es' -> 'es'
+     *    - Any explicit non-Spanish language -> 'en' (so tourists standing in DR keep English)
+     * 3) Timezone fallback against SPANISH_TIMEZONES -> 'es', otherwise 'en'
+     */
+    function detectInitialLanguage() {
+      const saved = getStoredLang();
+      if (saved) return saved;
+
+      try {
+        const primaryLang = (
+          (Array.isArray(navigator.languages) && navigator.languages.length > 0 && navigator.languages[0]) ||
+          navigator.language ||
+          ''
+        ).trim().toLowerCase();
+
+        if (primaryLang) {
+          return primaryLang.startsWith('es') ? 'es' : 'en';
+        }
+      } catch (err) {
+        // Fall through to timezone check
+      }
+
+      try {
+        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        if (tz && SPANISH_TIMEZONES.has(tz)) {
+          return 'es';
+        }
+      } catch (err) {
+        // Default to English
+      }
+
+      return 'en';
+    }
+
+    /**
+     * Studio Fleet Image Error Handler
+     * Displays bespoke navy/gold vehicle silhouettes on soft #F3F1EC backdrop if local JPGs are not yet added
+     */
+    function handleFleetImgError(imgEl) {
+      imgEl.style.display = 'none';
+      const fallback = imgEl.parentElement.querySelector('.fleet-fallback');
+      if (fallback) {
+        fallback.classList.remove('hidden');
+      }
+    }
+
+    /**
+     * Structured Dual-Language Route & Passenger Maps for Quick-Quote Widget
+     */
+    const QUOTE_ROUTE_MAP = {
+      azs: {
+        en: 'Samaná El Catey Airport (AZS) ↔ Las Terrenas',
+        es: 'Aeropuerto Samaná El Catey (AZS) ↔ Las Terrenas'
+      },
+      sdq: {
+        en: 'Santo Domingo Airport (SDQ) ↔ Las Terrenas',
+        es: 'Aeropuerto Santo Domingo (SDQ) ↔ Las Terrenas'
+      },
+      puj: {
+        en: 'Punta Cana Airport (PUJ) ↔ Las Terrenas',
+        es: 'Aeropuerto Punta Cana (PUJ) ↔ Las Terrenas'
+      },
+      local: {
+        en: 'Local Las Terrenas / Beaches',
+        es: 'Traslado Local Las Terrenas / Playas'
+      }
+    };
+
+    const QUOTE_PAX_MAP = {
+      '1-4': { en: '1–4', es: '1–4' },
+      '5-8': { en: '5–8', es: '5–8' },
+      '9-20': { en: '9–20', es: '9–20' },
+      '20+': { en: '20+ (Group / Coach)', es: '20+ (Grupo / Autobús)' }
+    };
+
+    /**
+     * Bilingual Message Composer:
+     * - When browsing in EN: returns EN query + divider + [Español] auto-translation for Osiris.
+     * - When browsing in ES: returns clean natural Spanish query only.
+     */
+    function formatWhatsAppMessage(enText, esText, lang) {
+      if (lang === 'es') {
+        return esText;
+      }
+      return `${enText}\n\n---\n[Español]\n${esText}`;
+    }
+
+    /**
+     * Complete Bilingual Copy & WhatsApp Template Registry
+     */
+    const I18N = {
+      en: {
+        nav_routes: 'Airport Routes',
+        nav_fleet: 'Our Fleet',
+        nav_local: 'Local Rides',
+        nav_reviews: 'Reviews (5.0★)',
+        nav_whatsapp: 'WhatsApp',
+
+        hero_trust_pill: '5.0 / 5.0 · 111+ Verified Google Reviews ↗',
+        hero_headline: 'Private Airport Transfers to Las Terrenas. <span class="italic text-gold font-normal">Effortless. Punctual. Direct.</span>',
+        hero_subheadline: 'No Uber in Samaná? Travel with Las Terrenas\' highest-rated private fleet. <strong class="text-white font-semibold">Led by Osiris De León · 24/7 Pre-Scheduled Pickups</strong> from AZS, SDQ &amp; PUJ.',
+        hero_perk_1: 'Private Direct Vehicles',
+        hero_perk_2: 'Flight Delay Tracking',
+        hero_perk_3: 'English & Spanish Dispatch',
+
+        quote_eyebrow: 'Instant Concierge Quote',
+        quote_title: 'Plan Your Transfer',
+        quote_online: '24/7 Direct',
+        quote_route_label: 'Select Route',
+        opt_route_azs: 'Samaná El Catey (AZS) ↔ Las Terrenas',
+        opt_route_sdq: 'Santo Domingo (SDQ) ↔ Las Terrenas',
+        opt_route_puj: 'Punta Cana (PUJ) ↔ Las Terrenas',
+        opt_route_local: 'Local Las Terrenas / Beaches',
+        quote_pax_label: 'Passengers',
+        opt_pax_1: '1–4 Passengers',
+        opt_pax_2: '5–8 Passengers',
+        opt_pax_3: '9–20 Passengers',
+        opt_pax_4: '20+ Group / Coach',
+        quote_date_label: 'Date (Optional)',
+        quote_cta: 'Get Instant Quote on WhatsApp',
+        quote_note: 'Messages include auto-Spanish translation so Osiris De León can reply immediately.',
+
+        trust_1_title: 'Led by Osiris De León',
+        trust_1_desc: 'Trusted local host & vetted Samaná driver team.',
+        trust_2_title: '5.0 ★ (111+ Google Reviews)',
+        trust_2_desc: 'Perfect 5-star traveler reputation in Las Terrenas.',
+        trust_3_title: 'Flight Delay Tracking',
+        trust_3_desc: 'We monitor your landing so your driver is waiting.',
+        trust_4_title: '24/7 Direct WhatsApp Dispatch',
+        trust_4_desc: 'Featured on GoByTaxi & Wanderlog · Zero middlemen.',
+
+        routes_eyebrow: 'Direct Airport Corridors',
+        routes_title: 'Seamless Arrivals to Las Terrenas',
+        routes_subtitle: 'Skip crowded airport lines and shared shuttles. Step out of arrivals straight into a private, air-conditioned vehicle reserved exclusively for your group.',
+        route_popular_tag: 'Most Requested',
+        route_azs_time: '~35–45 min',
+        route_azs_title: 'Samaná El Catey (AZS) ↔ Las Terrenas',
+        route_azs_desc: 'Closest international airport to paradise. Swift, scenic transfer directly to your beachfront villa, hotel, or Airbnb.',
+        route_sdq_time: '~2 – 2.5 hrs',
+        route_sdq_title: 'Santo Domingo Las Américas (SDQ) ↔ Las Terrenas',
+        route_sdq_desc: 'Direct via Scenic Atlantic Blvd. Safe, unhurried highway comfort with optional supermarket or coffee stops on request.',
+        route_puj_time: '~3.5 – 4 hrs',
+        route_puj_title: 'Punta Cana International (PUJ) ↔ Las Terrenas',
+        route_puj_desc: 'Private door-to-door comfort across the island. Spacious seating and seasoned highway drivers for effortless long-haul travel.',
+        badge_private: '✓ Private Direct Ride',
+        badge_ac: '✓ Cold A/C',
+        badge_meet: '✓ Meet & Greet at Arrivals',
+        route_cta: 'Check Rate on WhatsApp',
+
+        fleet_eyebrow: 'Modern White Executive Fleet',
+        fleet_title: 'Clean, Spacious Vehicles for Every Group Size',
+        fleet_subtitle: 'From private couple transfers to destination weddings and corporate retreats, every white fleet vehicle is immaculately maintained with strong A/C and ample luggage space.',
+        fleet_badge: 'Child Seat Assistance Available',
+        v1_pax_badge: '1–5 Pax',
+        v1_title: 'Private VIP Minivan',
+        v1_desc: 'Ideal for couples, families & luggage. Quiet cabin, smooth highway suspension, and comfortable boarding.',
+        v1_spec_pax: '👤 1–5 Pax',
+        v1_spec_bags: '🧳 5 Suitcases',
+        v2_pax_badge: '5–9 Pax',
+        v2_title: 'Executive Passenger Van',
+        v2_desc: 'Spacious comfort for medium groups, extended families, and travelers with surfboards or extra luggage.',
+        v2_spec_pax: '👤 5–9 Pax',
+        v2_spec_bags: '🧳 9 Suitcases',
+        v3_pax_badge: '10–22 Pax',
+        v3_title: 'Group Minibus / Coaster',
+        v3_desc: 'Built for weddings, wellness retreats & large families traveling together comfortably in one dedicated vehicle.',
+        v3_spec_pax: '👤 10–22 Pax',
+        v3_spec_bags: '🧳 Large Cargo',
+        v4_pax_badge: '25–50+ Pax',
+        v4_model: 'Full-Size Bus',
+        v4_title: 'Private Tour Coach',
+        v4_desc: 'Executive charter for large excursions, corporate groups & wedding shuttles with full undercarriage luggage bays.',
+        v4_spec_pax: '👤 25–50+ Pax',
+        v4_spec_bags: '🧳 Under-Bay',
+        spec_ac: '❄️ Cold A/C',
+        fleet_cta: 'Reserve This Vehicle',
+
+        local_eyebrow: 'Beyond The Airport',
+        local_title: 'Local & Samaná Peninsula Rides',
+        local_subtitle: 'Need a trusted driver for beach clubs, sunset dinners, or El Limón excursions? Tap any destination below to message Osiris directly.',
+        delivery_eyebrow: 'Trusted Courier Service',
+        delivery_title: 'Package & Document Delivery',
+        delivery_desc: 'Fast, secure hand-to-hand delivery across Las Terrenas, Samaná, and Santo Domingo routes.',
+        delivery_cta: 'Book via WhatsApp →',
+
+        steps_eyebrow: 'Zero-Friction Booking',
+        steps_title: 'How Your Transfer Works',
+        step_1_title: 'Tap WhatsApp & Share Flight',
+        step_1_desc: 'Send your airport, arrival time, and group size straight to Osiris De León—no lengthy forms or accounts.',
+        step_2_title: 'Instant Rate Confirmation',
+        step_2_desc: 'Receive a clear, fair private rate right away on WhatsApp along with your confirmed vehicle assignment.',
+        step_3_title: 'Meet Osiris or Team at Arrivals',
+        step_3_desc: 'We track your flight automatically. Step out of arrivals to a warm welcome, luggage help, and a cold A/C ride to Las Terrenas.',
+
+        reviews_eyebrow: '5.0 ★ Rated Across 111+ Google Reviews',
+        reviews_title: 'Trusted by Travelers Year After Year',
+        badge_gobytaxi: 'Featured on GoByTaxi',
+        badge_wanderlog: 'Featured on Wanderlog',
+        reviews_swipe_hint: 'Swipe to read verified traveler stories',
+        rev1_tag: 'Family & Car Seat Safe',
+        rev1_text: '"Osiris made our 2+ hour drive feel completely safe and knowledgeable from start to finish. He helped install our child\'s car seat, happily stopped for groceries on the way, and arranged a trusted associate for our follow-up trip."',
+        rev2_tag: '2+ Year Repeat Client',
+        rev2_text: '"We have relied on Osiris for over two years for everything from quick beach rides to 200 km airport transfers. Even during peak times, trusted colleagues step in seamlessly so travel plans never fail."',
+        rev3_tag: 'Round-Trip Airport VIP',
+        rev3_text: '"Smooth round-trip between Santo Domingo and Las Terrenas—punctual, easy scheduling, and safe driving. He shared local sights along the highway and even offered a neck pillow for the ride."',
+        rev4_tag: 'Fair Rates & Hospitality',
+        rev4_text: '"Osiris and his team went above and beyond to keep our family safe and welcomed across all our local transport needs—always punctual, friendly, and at very reasonable rates."',
+        rev_google_label: 'Verified Google Review',
+        rev_verify: 'Verify on Google ↗',
+        reviews_all_cta: 'Read All 111+ 5-Star Reviews on Google ↗',
+
+        footer_host: 'Host: Osiris De León',
+        footer_about: 'Premier private airport transfers and executive local transportation across Las Terrenas, Samaná, Santo Domingo, and Punta Cana.',
+        footer_hours: '24/7 Pre-Scheduled Airport Transfers via WhatsApp',
+        footer_cta: 'Message Osiris on WhatsApp →',
+        footer_map_caption: 'Las Terrenas Base · Samaná Peninsula',
+        footer_open_maps: 'Open Official Google Listing ↗',
+        footer_rights: 'All rights reserved.',
+        credit_prefix: 'Made with',
+        credit_by: 'by',
+
+        sticky_reviews: '(111 Reviews)',
+        sticky_cta: 'Book on WhatsApp'
+      },
+
+      es: {
+        nav_routes: 'Aeropuertos',
+        nav_fleet: 'Nuestra Flota',
+        nav_local: 'Traslados Locales',
+        nav_reviews: 'Reseñas (5.0★)',
+        nav_whatsapp: 'WhatsApp',
+
+        hero_trust_pill: '5.0 / 5.0 · 111+ Reseñas Verificadas en Google ↗',
+        hero_headline: 'Traslados Privados a Las Terrenas. <span class="italic text-gold font-normal">Puntuales. Seguros. Directos.</span>',
+        hero_subheadline: '¿Sin Uber en Samaná? Viaja con la flota privada mejor valorada de Las Terrenas. <strong class="text-white font-semibold">Dirigido por Osiris De León · Recogidas Programadas 24/7</strong> desde AZS, SDQ y PUJ.',
+        hero_perk_1: 'Vehículos 100% Privados',
+        hero_perk_2: 'Seguimiento de Vuelos',
+        hero_perk_3: 'Atención en Español e Inglés',
+
+        quote_eyebrow: 'Cotización Directa al Instante',
+        quote_title: 'Coordina Tu Traslado',
+        quote_online: 'Directo 24/7',
+        quote_route_label: 'Selecciona Tu Ruta',
+        opt_route_azs: 'Samaná El Catey (AZS) ↔ Las Terrenas',
+        opt_route_sdq: 'Santo Domingo (SDQ) ↔ Las Terrenas',
+        opt_route_puj: 'Punta Cana (PUJ) ↔ Las Terrenas',
+        opt_route_local: 'Traslado Local Las Terrenas / Playas',
+        quote_pax_label: 'Pasajeros',
+        opt_pax_1: '1–4 Pasajeros',
+        opt_pax_2: '5–8 Pasajeros',
+        opt_pax_3: '9–20 Pasajeros',
+        opt_pax_4: '20+ Grupo / Autobús',
+        quote_date_label: 'Fecha (Opcional)',
+        quote_cta: 'Cotizar al Instante por WhatsApp',
+        quote_note: 'Contacto directo por WhatsApp con Osiris De León (+1 829-399-5782).',
+
+        trust_1_title: 'Dirigido por Osiris De León',
+        trust_1_desc: 'Anfitrión local de confianza y equipo verificado.',
+        trust_2_title: '5.0 ★ (111+ Reseñas Google)',
+        trust_2_desc: 'Reputación perfecta de 5 estrellas en Las Terrenas.',
+        trust_3_title: 'Seguimiento de Vuelos',
+        trust_3_desc: 'Monitoreamos tu aterrizaje si tu vuelo se retrasa.',
+        trust_4_title: 'Despacho Directo WhatsApp 24/7',
+        trust_4_desc: 'Destacados en GoByTaxi y Wanderlog · Sin intermediarios.',
+
+        routes_eyebrow: 'Rutas Directas de Aeropuerto',
+        routes_title: 'Llegadas Sin Complicaciones a Las Terrenas',
+        routes_subtitle: 'Evita filas en el aeropuerto y transportes compartidos. Al salir de llegadas te espera un vehículo privado con aire acondicionado exclusivo para tu grupo.',
+        route_popular_tag: 'Más Solicitada',
+        route_azs_time: '~35–45 min',
+        route_azs_title: 'Samaná El Catey (AZS) ↔ Las Terrenas',
+        route_azs_desc: 'El aeropuerto internacional más cercano al paraíso. Traslado rápido y escénico directo a tu villa, hotel o Airbnb.',
+        route_sdq_time: '~2 – 2.5 hrs',
+        route_sdq_title: 'Santo Domingo Las Américas (SDQ) ↔ Las Terrenas',
+        route_sdq_desc: 'Directo por el Bulevar Turístico del Atlántico. Viaje seguro y cómodo con paradas opcionales en supermercado si lo necesitas.',
+        route_puj_time: '~3.5 – 4 hrs',
+        route_puj_title: 'Punta Cana Internacional (PUJ) ↔ Las Terrenas',
+        route_puj_desc: 'Comodidad privada puerta a puerta. Asientos amplios y choferes expertos en autopista para un viaje largo relajado.',
+        badge_private: '✓ Viaje Privado Directo',
+        badge_ac: '✓ Aire Acondicionado Frío',
+        badge_meet: '✓ Recibimiento en Llegadas',
+        route_cta: 'Consultar Tarifa por WhatsApp',
+
+        fleet_eyebrow: 'Flota Ejecutiva Moderna',
+        fleet_title: 'Vehículos Limpios y Amplios Para Cada Grupo',
+        fleet_subtitle: 'Desde traslados en pareja hasta bodas y retiros corporativos, cada unidad blanca se mantiene impecable con aire frío y amplio maletero.',
+        fleet_badge: 'Asistencia con Silla Infantil Disponible',
+        v1_pax_badge: '1–5 Pax',
+        v1_title: 'Minivan VIP Privada',
+        v1_desc: 'Ideal para parejas, familias y maletas. Cabina silenciosa, manejo suave en carretera y máximo confort.',
+        v1_spec_pax: '👤 1–5 Pax',
+        v1_spec_bags: '🧳 5 Maletas',
+        v2_pax_badge: '5–9 Pax',
+        v2_title: 'Van Ejecutiva de Pasajeros',
+        v2_desc: 'Espacio de sobra para grupos medianos, familias grandes y viajeros con tablas de surf o equipaje extra.',
+        v2_spec_pax: '👤 5–9 Pax',
+        v2_spec_bags: '🧳 9 Maletas',
+        v3_pax_badge: '10–22 Pax',
+        v3_title: 'Minibús / Coaster para Grupos',
+        v3_desc: 'Perfecto para bodas, retiros y familias grandes que desean viajar juntos en un solo vehículo privado.',
+        v3_spec_pax: '👤 10–22 Pax',
+        v3_spec_bags: '🧳 Gran Carga',
+        v4_pax_badge: '25–50+ Pax',
+        v4_model: 'Autobús Completo',
+        v4_title: 'Autobús Privado de Excursión',
+        v4_desc: 'Transporte ejecutivo para excursiones grandes, eventos corporativos y grupos de bodas con amplio maletero inferior.',
+        v4_spec_pax: '👤 25–50+ Pax',
+        v4_spec_bags: '🧳 Maletero Amplio',
+        spec_ac: '❄️ A/C Frío',
+        fleet_cta: 'Reservar Este Vehículo',
+
+        local_eyebrow: 'Más Allá del Aeropuerto',
+        local_title: 'Traslados Locales y Península de Samaná',
+        local_subtitle: '¿Necesitas un chofer de confianza para playas, cenas o excursiones a El Limón? Toca cualquier destino para escribirle directo a Osiris.',
+        delivery_eyebrow: 'Mensajería de Confianza',
+        delivery_title: 'Envío de Paquetes y Documentos',
+        delivery_desc: 'Entregas rápidas y seguras mano a mano entre Las Terrenas, Samaná y la ruta de Santo Domingo.',
+        delivery_cta: 'Coordinar por WhatsApp →',
+
+        steps_eyebrow: 'Reserva Sin Complicaciones',
+        steps_title: 'Cómo Funciona Tu Traslado',
+        step_1_title: 'Toca WhatsApp y Comparte Tu Vuelo',
+        step_1_desc: 'Envía tu aeropuerto, hora de llegada y cantidad de personas directo a Osiris De León, sin formularios largos.',
+        step_2_title: 'Confirmación de Tarifa al Instante',
+        step_2_desc: 'Recibe un precio claro y justo de inmediato por WhatsApp junto con tu vehículo asignado.',
+        step_3_title: 'Encuentra a Osiris o Su Equipo en Llegadas',
+        step_3_desc: 'Monitoreamos tu vuelo automáticamente. Sal de la terminal hacia una cálida bienvenida, ayuda con maletas y A/C frío.',
+
+        reviews_eyebrow: '5.0 ★ en Más de 111 Reseñas de Google',
+        reviews_title: 'La Confianza de Viajeros Año Tras Año',
+        badge_gobytaxi: 'Destacados en GoByTaxi',
+        badge_wanderlog: 'Destacados en Wanderlog',
+        reviews_swipe_hint: 'Desliza para leer reseñas verificadas',
+        rev1_tag: 'Seguridad Familiar y Silla Infantil',
+        rev1_text: '"Osiris hizo que nuestro trayecto de más de 2 horas fuera súper seguro y ameno. Nos ayudó a instalar la silla del bebé, paró en el supermercado con gusto y coordinó a un colega de confianza para nuestro siguiente viaje."',
+        rev2_tag: 'Cliente Frecuente por +2 Años',
+        rev2_text: '"Confiamos en Osiris hace más de dos años, desde viajes cortos a la playa hasta traslados de 200 km al aeropuerto. Incluso en temporada alta sus colegas responden sin fallar nunca."',
+        rev3_tag: 'VIP Ida y Vuelta al Aeropuerto',
+        rev3_text: '"Excelente traslado ida y vuelta entre Santo Domingo y Las Terrenas: puntual, fácil de agendar y manejo muy seguro. Nos mostró puntos de interés en la vía y hasta nos ofreció almohada de cuello."',
+        rev4_tag: 'Precios Justos y Hospitalidad',
+        rev4_text: '"Osiris y su equipo se esforzaron al máximo para mantener a nuestra familia segura y bien atendida en todos los traslados locales, siempre puntuales, amables y con tarifas muy razonables."',
+        rev_google_label: 'Reseña Verificada en Google',
+        rev_verify: 'Verificar en Google ↗',
+        reviews_all_cta: 'Ver las 111+ Reseñas de 5 Estrellas en Google ↗',
+
+        footer_host: 'Anfitrión: Osiris De León',
+        footer_about: 'Traslados privados de aeropuerto y transporte ejecutivo local en Las Terrenas, Samaná, Santo Domingo y Punta Cana.',
+        footer_hours: 'Traslados Pre-Agendados 24/7 por WhatsApp',
+        footer_cta: 'Escribir a Osiris por WhatsApp →',
+        footer_map_caption: 'Base en Las Terrenas · Península de Samaná',
+        footer_open_maps: 'Abrir Perfil Oficial en Google ↗',
+        footer_rights: 'Todos los derechos reservados.',
+        credit_prefix: 'Hecho con',
+        credit_by: 'por',
+
+        sticky_reviews: '(111 Reseñas)',
+        sticky_cta: 'Reservar por WhatsApp'
+      }
+    };
+
+    /**
+     * Pre-Filled Bilingual WhatsApp Pairs (EN + ES) for All Static CTAs
+     */
+    const WA_TEMPLATES = {
+      general: {
+        en: "Hello Osiris! I found Taxi Transfer Las Terrenas y AirPort online and I'd like a quote for a private transfer.",
+        es: '¡Hola Osiris! Vi la página de Taxi Transfer Las Terrenas y AirPort y quisiera cotizar un traslado privado.'
+      },
+      delivery: {
+        en: "Hello Osiris! I'd like to arrange a secure package or document delivery with Taxi Transfer Las Terrenas y AirPort.",
+        es: '¡Hola Osiris! Quisiera coordinar un envío seguro de paquete o documento con Taxi Transfer Las Terrenas y AirPort.'
+      },
+      routes: {
+        azs: {
+          en: "Hello Osiris! I'd like to check the rate for a private airport transfer:\n• Route: Samaná El Catey Airport (AZS) ↔ Las Terrenas",
+          es: '¡Hola Osiris! Quisiera consultar la tarifa para un traslado privado:\n• Ruta: Aeropuerto Samaná El Catey (AZS) ↔ Las Terrenas'
+        },
+        sdq: {
+          en: "Hello Osiris! I'd like to check the rate for a private airport transfer:\n• Route: Santo Domingo Airport (SDQ) ↔ Las Terrenas",
+          es: '¡Hola Osiris! Quisiera consultar la tarifa para un traslado privado:\n• Ruta: Aeropuerto Santo Domingo (SDQ) ↔ Las Terrenas'
+        },
+        puj: {
+          en: "Hello Osiris! I'd like to check the rate for a private airport transfer:\n• Route: Punta Cana Airport (PUJ) ↔ Las Terrenas",
+          es: '¡Hola Osiris! Quisiera consultar la tarifa para un traslado privado:\n• Ruta: Aeropuerto Punta Cana (PUJ) ↔ Las Terrenas'
+        }
+      },
+      fleet: {
+        v1: {
+          en: "Hello Osiris! I'd like to reserve the Private VIP Minivan (Honda Odyssey, 1–5 passengers) for a transfer in Las Terrenas.",
+          es: '¡Hola Osiris! Quisiera reservar la Minivan VIP Privada (Honda Odyssey, 1–5 pasajeros) para un traslado en Las Terrenas.'
+        },
+        v2: {
+          en: "Hello Osiris! I'd like to reserve the Executive Passenger Van (Hyundai H1-style, 5–9 passengers) for a transfer in Las Terrenas.",
+          es: '¡Hola Osiris! Quisiera reservar la Van Ejecutiva de Pasajeros (Hyundai H1, 5–9 pasajeros) para un traslado en Las Terrenas.'
+        },
+        v3: {
+          en: "Hello Osiris! I'd like to reserve the Group Minibus / Coaster (Toyota Coaster, 10–22 passengers) for a group transfer.",
+          es: '¡Hola Osiris! Quisiera reservar el Minibús / Coaster para Grupos (Toyota Coaster, 10–22 pasajeros) para un traslado grupal.'
+        },
+        v4: {
+          en: "Hello Osiris! I'd like to reserve the Private Tour Coach (Full-Size Bus, 25–50+ passengers) for a group transfer or excursion.",
+          es: '¡Hola Osiris! Quisiera reservar el Autobús Privado de Excursión (25–50+ pasajeros) para un traslado o excursión grupal.'
+        }
+      }
+    };
+
+    /**
+     * Build Encoded WhatsApp Deep Link
+     */
+    function buildWaUrl(message) {
+      return `${WHATSAPP_BASE}?text=${encodeURIComponent(message)}`;
+    }
+
+    /**
+     * Update Every WhatsApp CTA Link Across the Page to Match Active Language
+     */
+    function updateAllWhatsAppLinks(lang) {
+      document.querySelectorAll('[data-wa-type]').forEach((el) => {
+        const type = el.getAttribute('data-wa-type');
+        let pair = WA_TEMPLATES.general;
+
+        if (type === 'route') {
+          const key = el.getAttribute('data-wa-key');
+          pair = WA_TEMPLATES.routes[key] || WA_TEMPLATES.general;
+        } else if (type === 'fleet') {
+          const key = el.getAttribute('data-wa-key');
+          pair = WA_TEMPLATES.fleet[key] || WA_TEMPLATES.general;
+        } else if (type === 'delivery') {
+          pair = WA_TEMPLATES.delivery;
+        } else if (type === 'local') {
+          const dest = el.getAttribute('data-wa-dest') || 'Las Terrenas';
+          pair = {
+            en: `Hello Osiris! I'd like to schedule a local ride to/from ${dest}.`,
+            es: `¡Hola Osiris! Quisiera coordinar un traslado local hacia/desde ${dest}.`
+          };
+        }
+
+        const finalMsg = formatWhatsAppMessage(pair.en, pair.es, lang);
+        el.setAttribute('href', buildWaUrl(finalMsg));
+      });
+    }
+
+    /**
+     * Instant EN / ES Language Switcher
+     * @param {string} lang - 'en' or 'es'
+     * @param {boolean} persist - saves explicit manual choice to localStorage
+     */
+    function setLanguage(lang, persist = false) {
+      if (!I18N[lang]) return;
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      if (persist) {
+        saveStoredLang(lang);
+      }
+
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      // Update active toggle pill styling & ARIA state
+      const enBtn = document.getElementById('btn-lang-en');
+      const esBtn = document.getElementById('btn-lang-es');
+
+      if (enBtn && esBtn) {
+        const activeClasses = 'px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all bg-gold text-navy';
+        const inactiveClasses = 'px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide transition-all text-white/80 hover:text-white';
+
+        enBtn.className = lang === 'en' ? activeClasses : inactiveClasses;
+        esBtn.className = lang === 'es' ? activeClasses : inactiveClasses;
+        enBtn.setAttribute('aria-pressed', String(lang === 'en'));
+        esBtn.setAttribute('aria-pressed', String(lang === 'es'));
+      }
+
+      // Sync every WhatsApp button with localized / dual-language pre-filled message
+      updateAllWhatsAppLinks(lang);
+    }
+
+    /**
+     * Quick-Quote Form Submission -> Launches Structured Bilingual EN+ES (or ES) WhatsApp Inquiry
+     */
+    document.getElementById('quick-quote-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      try {
+        const routeVal = document.getElementById('quote-route').value;
+        const paxVal = document.getElementById('quote-pax').value;
+        const dateVal = document.getElementById('quote-date').value;
+
+        const routePair = QUOTE_ROUTE_MAP[routeVal] || QUOTE_ROUTE_MAP.sdq;
+        const paxPair = QUOTE_PAX_MAP[paxVal] || QUOTE_PAX_MAP['1-4'];
+
+        const enDateLine = dateVal ? `\n• Date: ${dateVal}` : '';
+        const esDateLine = dateVal ? `\n• Fecha: ${dateVal}` : '';
+
+        const enText =
+          `Hello Osiris! I'd like a quote for a private transfer:\n` +
+          `• Route: ${routePair.en}\n` +
+          `• Passengers: ${paxPair.en}${enDateLine}`;
+
+        const esText =
+          `¡Hola Osiris! Quisiera cotizar un traslado privado:\n` +
+          `• Ruta: ${routePair.es}\n` +
+          `• Pasajeros: ${paxPair.es}${esDateLine}`;
+
+        const fullMessage = formatWhatsAppMessage(enText, esText, currentLang);
+        window.open(buildWaUrl(fullMessage), '_blank', 'noopener,noreferrer');
+      } catch (err) {
+        const fallbackMsg = formatWhatsAppMessage(WA_TEMPLATES.general.en, WA_TEMPLATES.general.es, currentLang);
+        window.open(buildWaUrl(fallbackMsg), '_blank', 'noopener,noreferrer');
+      }
+    });
+
+    /**
+     * Local YYYY-MM-DD helper (avoids UTC off-by-one evening date bugs in the Caribbean)
+     */
+    function getLocalTodayIso() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    /**
+     * Boot Page on DOM Ready
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      // Dynamic footer copyright year
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Lock Quick-Quote date picker to today or future local dates
+      const dateInput = document.getElementById('quote-date');
+      if (dateInput) {
+        dateInput.setAttribute('min', getLocalTodayIso());
+      }
+
+      // Apply 0ms automatic language detection without overwriting manual preference
+      const initialLang = detectInitialLanguage();
+      setLanguage(initialLang, false);
+
+      // Smooth intersection observer for scroll reveals
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -25px 0px' }
+        );
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+    });
+  </script>
+</body>
+</html>
